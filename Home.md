@@ -5,5 +5,6 @@
    *  [Quick Start with GrovePi hat for Raspberry Pi and Grove/Seed Sensors](https://github.com/RADAR-base/RADAR-IoT/wiki/Quick-Start-with-GrovePi-and-Grove-Seed-sensors)
 2. Extending
    *  [Adding a new sensor](https://github.com/RADAR-base/RADAR-IoT/wiki/Adding-a-new-Sensor-or-Device)
+   *  [Adding a new Grove/Seed sensor with GrovePi](https://github.com/RADAR-base/RADAR-IoT/wiki/Adding-a-new-Grove-Seed-sensor-with-GrovePi)
 5. [Production Deployments](https://github.com/RADAR-base/RADAR-IoT/wiki/Production-Deployments)
 
