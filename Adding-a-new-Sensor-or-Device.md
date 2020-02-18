@@ -221,6 +221,10 @@ influxDbConfig:
   retentionPolicyReplicationFactor: 1
 ```
 
+Now, run the application using Gradle - 
+```shell
+./gradlew run
+```
 This will enable sending data to Influx Db. Now we will set up Grafana to view this data.
 
 ### Set Up Grafana
