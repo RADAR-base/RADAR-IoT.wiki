@@ -6,5 +6,6 @@
 2. Extending
    *  [Adding a new sensor](https://github.com/RADAR-base/RADAR-IoT/wiki/Adding-a-new-Sensor-or-Device)
    *  [Adding a new Grove/Seed sensor with GrovePi](https://github.com/RADAR-base/RADAR-IoT/wiki/Adding-a-new-Grove-Seed-sensor-with-GrovePi)
-5. [Production Deployments](https://github.com/RADAR-base/RADAR-IoT/wiki/Production-Deployments)
+3. [Supported Sensors](https://github.com/RADAR-base/RADAR-IoT/wiki/Supported-Sensors)
+4. [Production Deployments](https://github.com/RADAR-base/RADAR-IoT/wiki/Production-Deployments)
 
