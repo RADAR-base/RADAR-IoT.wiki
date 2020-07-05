@@ -12,4 +12,4 @@
 4. [Deployments](https://github.com/RADAR-base/RADAR-IoT/wiki/Production-Deployments)
    *  [Production Deployments]()
    *  [Development Deployments]()
-
+5. [Optimizations](https://github.com/RADAR-base/RADAR-IoT/wiki/Optimizations)
