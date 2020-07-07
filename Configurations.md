@@ -53,3 +53,30 @@ sensorConfigs:
       - consumerName: "influx_db"
         converterClass: "org.radarbase.iot.converter.influxdb.grovepi.TempAndHumiditySensorInfluxDbConverter"
 ```
+
+## PIR Motion Sensor
+
+### python module
+```yaml
+sensors:
+  - name: "grovepi_pir_motion"
+    module: "sensors.grovepi"
+    class: "PIRMotionSensor"
+    publishing_topic: "data-stream/sensors/grovepi-pir-motion"
+    poll_frequency_ms: 1000
+    flush_size: 10
+    flush_after_s: 1000
+```
+
+### data uploader module
+```yaml
+sensorConfigs:
+  - sensorName: "grovepi-pir-motion"
+    inputTopic: "data-stream/sensors/grovepi-pir-motion"
+    outputTopic: "radar_iot_grove_pi_pir_motion"
+    converterClasses:
+      - consumerName: "rest_proxy"
+        converterClass: "org.radarbase.iot.converter.avro.grovepi.PIRMotionSensorAvroConverter"
+      - consumerName: "influx_db"
+        converterClass: "org.radarbase.iot.converter.influxdb.grovepi.PIRMotionSensorInfluxDbConverter"
+```
