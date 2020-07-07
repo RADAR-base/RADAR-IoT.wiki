@@ -104,7 +104,7 @@ sensorConfigs:
     outputTopic: "radar_iot_grove_pi_light"
     converterClasses:
       - consumerName: "rest_proxy"
-        converterClass: "org.radarbase.iot.converter.avro.grovepi.LightAvroConverter"
+        converterClass: "org.radarbase.iot.converter.avro.grovepi.LightSensorAvroConverter"
       - consumerName: "influx_db"
         converterClass: "org.radarbase.iot.converter.influxdb.grovepi.LightSensorInfluxDbConverter"
 ```
